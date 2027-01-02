@@ -79,6 +79,17 @@ export const Footer: React.FC = () => {
             )}
           </span>
           <span>{t('Currency: OMR (Omani Rial)', 'العملة: ريال عُماني (OMR)')}</span>
+          <span>
+            {t('Website concept by ', 'فكرة الموقع: ')}
+            <a
+              href="https://naswih.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: '#FFFFFF', textDecoration: 'underline', textUnderlineOffset: 3 }}
+            >
+              Naswih
+            </a>
+          </span>
         </div>
       </div>
     </footer>
